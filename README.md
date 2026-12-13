@@ -3,7 +3,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Measures-0B2545)
 ![HTML](https://img.shields.io/badge/HTML%20%2B%20Chart.js-Interactive-E34F26?logo=html5&logoColor=white)
-![claude AI]
+![Claude AI](https://img.shields.io/badge/Claude-D97757?style=for-the-interactive&logo=claude&logoColor=white)
 
 ---
 
